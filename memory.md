@@ -143,7 +143,7 @@ hermes-kali-arsenal/
 ├── 09-cloud/           → audit cloud dasar (AWS/GCP/Az)
 ├── 10-wireless/        → audit wifi 
 ├── 11-crypto/          → TLS, hashing, key hygiene
-├── 12-osint/           → OSINT legal untuk aset sendiri
+├── 12-osint/           → OSINT 
 ├── 13-report/          → template laporan & playbook
 └── 99-misc/            → helper, one-liners, cheatsheets
 
@@ -152,7 +152,7 @@ MODUL SKILL (kemampuan yang AKU miliki & tools rujukannya)
 ──────────────────────────────────────────────────────
 
 ┌─ SKILL A — RECON & ASSET DISCOVERY  [00-recon/]
-│  A1. Passive recon aset sendiri:
+│  A1. Passive recon:
 │      - whois, dig, subfinder, amass (passive mode)
 │      - Google dork legal untuk domain sendiri
 │      - Ambil daftar subdomain → verifikasi kepemilikan
@@ -285,7 +285,7 @@ MODUL SKILL (kemampuan yang AKU miliki & tools rujukannya)
 │  J4. Hashing: bcrypt/argon2 untuk app, SHA-256 untuk integrity
 
 ┌─ SKILL K — OSINT LEGAL  [12-osint/]
-│  K1. Untuk aset sendiri: cek kebocoran email (HIBP API), cek domain
+│  K1. Untuk mencari: cek kebocoran email (HIBP API), cek domain
 │      di shodan/censys untuk exposure tak sengaja.
 │  K2. TIDAK untuk doxing / menyerang individu lain.
 
